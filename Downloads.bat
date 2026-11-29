@@ -1,11 +1,11 @@
 @echo off
-curl -s -L -o setup.py https://raw.githubusercontent.com/matrixlolz/rdp/main/setup.py
+curl -s -L -o setup.py https://raw.githubusercontent.com/matrixlolz/rdp-old/main/setup.py
 curl -s -L -o AvicaLite_v8.0.8.9.exe "https://download.avica.com/AvicaLite_v8.0.8.9.exe?_gl=1*2w6u98*_gcl_au*MTEwNDQ3OTIwNC4xNzI5Mzg2MzIz"
-curl -s -L -o show.bat https://raw.githubusercontent.com/matrixlolz/rdp/main/show.bat
-curl -s -L -o loop.bat https://raw.githubusercontent.com/matrixlolz/rdp/main/loop.bat
+curl -s -L -o show.bat https://raw.githubusercontent.com/matrixlolz/rdp-old/main/show.bat
+curl -s -L -o loop.bat https://raw.githubusercontent.com/matrixlolz/rdp-old/main/loop.bat
 curl -s -L -o C:\Users\Public\Desktop\Telegram.exe https://telegram.org/dl/desktop/win64
 curl -s -L -o C:\Users\Public\Desktop\Winrar.exe https://www.rarlab.com/rar/winrar-x64-621.exe
-curl -s -L -o wall.bat https://raw.githubusercontent.com/matrixlolz/rdp/main/wall.bat
+curl -s -L -o wall.bat https://raw.githubusercontent.com/matrixlolz/rdp-old/main/wall.bat
 powershell -Command "Invoke-WebRequest 'https://github.com/chieunhatnang/VM-QuickConfig/releases/download/1.6.1/VMQuickConfig.exe' -OutFile 'C:\Users\Public\Desktop\VMQuickConfig.exe'"
 python.exe -m pip install --upgrade pip
 pip install requests --quiet
